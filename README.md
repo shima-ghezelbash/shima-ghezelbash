@@ -1,16 +1,35 @@
 ## Hi there 👋
 
-<!--
-**shima-ghezelbash/shima-ghezelbash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋 I'm Shima Ghezelbash
 
-Here are some ideas to get you started:
+## Master's Graduate in Information Technology (IT)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an Information Technology (IT) graduate with a interest in Data Science ,Medical AI, Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and Business Intelligence.
+
+### 💻 Skills
+- Python
+- Django
+- SQL Server
+- T-SQL
+- Power BI
+- SSIS & ETL
+- Machine Learning
+- Deep Learning
+- Computer Vision
+
+### 🎯 Research Interests
+- Artificial Intelligence
+- Medical AI
+- Computer Vision
+- Deep Learning
+- Data Science
+- Business Intelligence
+
+📫 **GitHub:** https://github.com/shima-ghezelbash
+
+
+- 🌱 I’m currently learning AI , Medical AI 
+- 👯 I’m looking to collaborate on  AI , Medical AI 
+
+- 📫 How to reach me: shima.ghezelbash1986@gmail.com - 09198924470
+
