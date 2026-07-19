@@ -2,7 +2,7 @@
 
 ## Master's Graduate in Information Technology (IT)
 
-I am an Information Technology (IT) graduate with a interest in Data Science ,Medical AI, Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and Business Intelligence.
+I am an Information Technology (IT) graduate with a interest in Data Science , Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and Business Intelligence.
 
 ### 💻 Skills
 - Python
@@ -19,7 +19,6 @@ I am an Information Technology (IT) graduate with a interest in Data Science ,Me
 
 ### 🎯 Research Interests
 - Artificial Intelligence
-- Medical AI
 - Computer Vision
 - Deep Learning
 - Data Science
@@ -28,7 +27,7 @@ I am an Information Technology (IT) graduate with a interest in Data Science ,Me
 📫 **GitHub:** https://github.com/shima-ghezelbash
 
 
-- 🌱 I’m currently learning AI , Medical AI 
-- 👯 I’m looking to collaborate on  AI , Medical AI 
+- 🌱 I’m currently learning AI 
+- 👯 I’m looking to collaborate on  AI 
 - 📫 How to reach me: shima.ghezelbash1986@gmail.com - 09198924470
 
