@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Hi 👋 I'm Shima Ghezelbash
+# Hi I'm Shima Ghezelbash
 
 ## Master's Graduate in Information Technology (IT)
 
@@ -8,14 +6,16 @@ I am an Information Technology (IT) graduate with a interest in Data Science ,Me
 
 ### 💻 Skills
 - Python
-- Django
-- SQL Server
-- T-SQL
-- Power BI
-- SSIS & ETL
 - Machine Learning
 - Deep Learning
 - Computer Vision
+- Django
+- SQL Server
+- T-SQL
+- SSIS & ETL
+- SSAS & Tabular
+- Power BI
+
 
 ### 🎯 Research Interests
 - Artificial Intelligence
@@ -30,6 +30,5 @@ I am an Information Technology (IT) graduate with a interest in Data Science ,Me
 
 - 🌱 I’m currently learning AI , Medical AI 
 - 👯 I’m looking to collaborate on  AI , Medical AI 
-
 - 📫 How to reach me: shima.ghezelbash1986@gmail.com - 09198924470
 
