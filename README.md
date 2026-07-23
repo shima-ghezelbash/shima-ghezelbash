@@ -1,4 +1,4 @@
-# Hi I'm Shima Ghezelbash
+# I'm Shima Ghezelbash
 
 ## Master's Graduate in Information Technology (IT)
 
