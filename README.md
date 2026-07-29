@@ -19,6 +19,7 @@ I am an Information Technology (IT) graduate with a interest in Data Science , A
 
 ### 🎯 Research Interests
 - Artificial Intelligence
+- image processing
 - Computer Vision
 - Deep Learning
 - Data Science
